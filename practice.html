@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+<style>
+    body {
+        margin: 0;
+        font-family: Georgia, serif;
+    }
+
+    #heading{
+        text-align: center;
+        color: #000000;
+        background-color: #c6abab;
+        padding: 20px;
+        margin:0;
+        border-radius: 10px;
+    }
+    #nav-bar{
+        display: flex;
+        background-color: #502d2d;
+        padding: 10px;
+        border-radius: 10px;
+    }
+    #nav-bar a{
+        text-decoration: none;
+        color: #ffffff;
+        margin: 0 15px;
+        font-size: 18px;
+    }
+
+
+    #main-row {
+        display: flex;
+        gap: 20px;            
+        align-items: flex-start; 
+        margin-top: 20px;
+    }
+
+    #quick-links{
+        width: 20%;
+        height: 500px;
+        background-color: #c6abab;
+        padding: 20px;
+        border-radius: 10px;
+        margin-top: 0;
+        box-sizing: border-box;
+    }
+
+    #quick-links a{
+        display:flex;
+        flex-direction:column;
+        text-decoration: none;
+        color: #000000;
+        margin: 20px 0;
+    }
+
+ 
+    #Content{
+        flex: 1;              
+        padding: 20px;
+        box-sizing: border-box;
+    }
+
+    #Content img{
+        width: 40%;
+        height: 250px;              
+        border-radius: 10px;
+        background-color: #eee;      
+        object-fit: cover;
+    }
+
+</style>
+</head>
+<body>
+    <div id="heading">
+        <h1>MY COLLEGE</h1><br>
+        <h3>KNOWLEDGE IS THE POWER</h3>
+    </div>
+
+    <div id="nav-bar">
+        <a href="#">Home</a>
+        <a href="#">About</a>
+        <a href="#">Contact</a>
+        <a href="#">Services</a>
+    </div>
+
+    <div id="main-row">
+        <div id="quick-links">
+            <h2>Quick Links</h2>
+            <ul>
+                <li><a href="#">Admissions</a></li>
+                <li><a href="#">Results</a></li>
+                <li><a href="#">Library</a></li>
+            </ul>
+        </div>
+
+        <div id="Content">
+            <h1>Welcome to Our College</h1>
+            <img src="data:image/jpeg;base64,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" alt="College campus photo">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSIzu5JtcShemBFJZFWS5AgvMJFpaBRzaeo7IiWIZOhQAm7ko3cC493qXQ3&s=10" >
+            <h5>Welcome to OUR College website</h5>
+        </div>
+
+    </div>
+
+     
+
+</body>
+</html>
